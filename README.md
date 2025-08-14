@@ -1,3 +1,4 @@
 # bharat-best
-Author- Suhaani Singh
+Author- Suhaani Singh \n
+SVNIT
 
